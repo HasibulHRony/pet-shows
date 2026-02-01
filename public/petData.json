@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Golden Retriever",
+    "type": "Dog",
+    "age": 3,
+    "gender": "Male",
+    "color": "Golden",
+    "price": 450,
+    "vaccinated": true,
+    "img": "https://images.unsplash.com/photo-1552053831-71594a27632d"
+  },
+  {
+    "id": 2,
+    "name": "Persian Cat",
+    "type": "Cat",
+    "age": 2,
+    "gender": "Female",
+    "color": "White",
+    "price": 380,
+    "vaccinated": true,
+    "img": "https://images.unsplash.com/photo-1592194996308-7b43878e84a6"
+  },
+  {
+    "id": 3,
+    "name": "Parrot",
+    "type": "Bird",
+    "age": 1,
+    "gender": "Male",
+    "color": "Green",
+    "price": 120,
+    "vaccinated": false,
+    "img": "https://images.unsplash.com/photo-1544923408-75c5cef46f14"
+  },
+  {
+    "id": 4,
+    "name": "Hamster",
+    "type": "Rodent",
+    "age": 1,
+    "gender": "Female",
+    "color": "Brown",
+    "price": 60,
+    "vaccinated": false,
+    "img": "https://images.unsplash.com/photo-1611078489935-0cb964de46d6"
+  },
+  {
+    "id": 5,
+    "name": "Siamese Cat",
+    "type": "Cat",
+    "age": 2,
+    "gender": "Male",
+    "color": "Cream",
+    "price": 400,
+    "vaccinated": true,
+    "img": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131"
+  },
+  {
+    "id": 6,
+    "name": "German Shepherd",
+    "type": "Dog",
+    "age": 4,
+    "gender": "Male",
+    "color": "Black & Tan",
+    "price": 500,
+    "vaccinated": true,
+    "img": "https://images.unsplash.com/photo-1558788353-f76d92427f16"
+  },
+  {
+    "id": 7,
+    "name": "Rabbit",
+    "type": "Mammal",
+    "age": 1,
+    "gender": "Female",
+    "color": "White",
+    "price": 90,
+    "vaccinated": false,
+    "img": "https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308"
+  },
+  {
+    "id": 8,
+    "name": "Canary",
+    "type": "Bird",
+    "age": 1,
+    "gender": "Male",
+    "color": "Yellow",
+    "price": 75,
+    "vaccinated": false,
+    "img": "https://images.unsplash.com/photo-1552728089-57bdde30beb3"
+  },
+  {
+    "id": 9,
+    "name": "Pug",
+    "type": "Dog",
+    "age": 2,
+    "gender": "Female",
+    "color": "Fawn",
+    "price": 420,
+    "vaccinated": true,
+    "img": "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8"
+  },
+  {
+    "id": 10,
+    "name": "British Shorthair",
+    "type": "Cat",
+    "age": 3,
+    "gender": "Male",
+    "color": "Gray",
+    "price": 460,
+    "vaccinated": true,
+    "img": "https://images.unsplash.com/photo-1606214174585-fe31582dc6ee"
+  },
+  {
+    "id": 11,
+    "name": "Turtle",
+    "type": "Reptile",
+    "age": 5,
+    "gender": "Unknown",
+    "color": "Green",
+    "price": 110,
+    "vaccinated": false,
+    "img": "https://images.unsplash.com/photo-1505761671935-60b3a7427bad"
+  },
+  {
+    "id": 12,
+    "name": "Love Bird",
+    "type": "Bird",
+    "age": 1,
+    "gender": "Female",
+    "color": "Mixed",
+    "price": 95,
+    "vaccinated": false,
+    "img": "https://images.unsplash.com/photo-1546182990-dffeafbe841d"
+  }
+]
